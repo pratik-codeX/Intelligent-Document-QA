@@ -248,5 +248,3 @@ python -m pip install -r requirements.txt
 - Add automated tests for PDF extraction, chunking, retrieval, and API communication.
 
 ## License
-
-Add a license file and update this section if you intend to distribute the project under a specific open-source license.
